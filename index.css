@@ -2380,6 +2380,10 @@ table tr i {
     .form-control {
         width: 59%;
     }
+    .frontpage{
+        left: 20%;
+            top: 185px;
+    }
 
     .logodiv {
         margin-top: 10px;
@@ -2568,6 +2572,10 @@ table tr i {
     .name span:nth-child(2) {
          display: none;
     }
+    .resume{
+            animation-timeline: scroll();
+    animation-range: entry 0 cover 17%
+    }
 
     .name span:nth-child(3) {
          display: none;
@@ -2636,11 +2644,11 @@ table tr i {
         width: 46%;
     }
     .yourcareer>img {
-    width: 49%;
-    height: 155px;
-    left: -29px;
-    z-index: -3;
-    overflow: hidden;
+            width: 35%;
+        height: 129px;
+        left: -11px;
+        z-index: -3;
+        overflow: hidden;
     }
 
     .question {
@@ -2686,5 +2694,8 @@ table tr i {
     }
     .com{
         width: 45%;
+    }
+    .info button {
+    width: 45%;
     }
 }
